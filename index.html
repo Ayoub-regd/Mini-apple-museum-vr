@@ -81,10 +81,9 @@
             <a-asset-item id="le-mac" src="assets/models/macbook/MacBook_Neo_3D_Model.glb"></a-asset-item>
             <a-asset-item id="apple-logo" src="assets/models/logo/apple_3d.glb"></a-asset-item>
 
-            <a-asset-item id="iphone-model" src="assets/models/iphone/apple_iphone_13_pro_max.glb"></a-asset-item>
+            <a-asset-item id="iphone-model" src="assets/models/iphone/sketchfab/scene.gltf"></a-asset-item>
             <a-asset-item id="ipad-model" src="assets/models/ipad/apple_ipad_pro.glb"></a-asset-item>
-            <a-asset-item id="watch-obj" src="assets/models/watch/watch.obj"></a-asset-item>
-            <a-asset-item id="watch-mtl" src="assets/models/watch/watch.mtl"></a-asset-item>
+            <a-asset-item id="watch-model" src="assets/models/watch/sketchfab/scene.gltf"></a-asset-item>
             <a-asset-item id="vision-pro-glb" src="assets/models/vision-pro/vision-pro.glb"></a-asset-item>
         </a-assets>
 
@@ -141,8 +140,8 @@
             <a-text value="iPhone 13 Pro Max" position="0 3.35 0" align="center" width="3.4" color="#cbd5e1"
                 scale="0.75 0.75 0.75"></a-text>
             <a-cylinder class="borne-base" position="0 0.08 0" radius="0.55" height="0.16" color="#2563eb"></a-cylinder>
-            <a-entity class="clickable" ma-logique gltf-model="#iphone-model" position="0 1.5 0" rotation="0 180 0"
-                scale="1 1 1"
+            <a-entity class="clickable" ma-logique gltf-model="#iphone-model" position="0 0.95 0" rotation="0 180 0"
+                scale="0.36 0.36 0.36"
                 animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: linear">
             </a-entity>
         </a-entity>
@@ -177,7 +176,7 @@
             <a-text value="Watch Series 5" position="0 3.35 0" align="center" width="3" color="#cbd5e1"
                 scale="0.75 0.75 0.75"></a-text>
             <a-cylinder class="borne-base" position="0 0.08 0" radius="0.45" height="0.16" color="#2563eb"></a-cylinder>
-            <a-entity class="clickable" ma-logique obj-model="obj: #watch-obj; mtl: #watch-mtl" position="0 1.5 0"
+            <a-entity class="clickable" ma-logique gltf-model="#watch-model" position="0 0.95 0"
                 rotation="0 180 0" scale="0.015 0.015 0.015"
                 animation="property: rotation; to: 0 360 0; loop: true; dur: 9000; easing: linear">
             </a-entity>
